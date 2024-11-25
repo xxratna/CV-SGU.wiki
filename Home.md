@@ -3,6 +3,7 @@ Welcome to the CV-SGU wiki!
 Here you can find the resources and materials for the day 2 MATLAB workshop on Computer Vision.
 
 The object detection code is [here](https://github.com/xxratna/CV-SGU/blob/main/CV_objDetection.mlx).
+Sample videos are [here](https://github.com/intel-iot-devkit/sample-videos).
 
 Some useful links:
 * [MATLAB Computer Vision Onramp](https://matlabacademy.mathworks.com/details/computer-vision-onramp/orcv): this is the basis of the code. If you finish this course, you can get a certificate from MathWorks.
