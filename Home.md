@@ -1,6 +1,6 @@
 Welcome to the CV-SGU wiki!
 
-Here you can find the resources and materials for the day 2 MATLAB workshop.
+Here you can find the resources and materials for the day 2 MATLAB workshop on Computer Vision.
 
 Some useful links:
 * [MATLAB Computer Vision Onramp](https://matlabacademy.mathworks.com/details/computer-vision-onramp/orcv): this is the basis of the code
