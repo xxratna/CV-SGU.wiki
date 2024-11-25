@@ -13,3 +13,4 @@ Some useful links:
 Additional reading materials:
 * [Semantic segmentation](https://encord.com/blog/guide-to-semantic-segmentation/)
 * [Ramping up machine learning and vision-based automation with synthetic data; Siemens article](https://blogs.sw.siemens.com/tecnomatix/ramping-up-machine-learning-and-vision-based-automation-with-synthetic-data/)
+* [Choosing an object detector](https://www.mathworks.com/help/vision/ug/choose-an-object-detector.html)
