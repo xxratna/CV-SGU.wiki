@@ -8,6 +8,7 @@ Some useful links:
 * [Face parts detection; MATLAB File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/36855-face-parts-detection?s_tid=srchtitle_support_results_2_face%20detection)
 * [Face detection and tracking using live video acquisition](https://www.mathworks.com/help/vision/ug/face-detection-and-tracking-using-live-video-acquisition.html?searchHighlight=face%20detection&s_tid=srchtitle_support_results_10_face%20detection 
 )
+* [MATLAB Image Processing Onramp](https://matlabacademy.mathworks.com/details/image-processing-with-matlab/mlip)
 
 Additional reading materials:
 * [Semantic segmentation](https://encord.com/blog/guide-to-semantic-segmentation/)
