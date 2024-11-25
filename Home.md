@@ -1,0 +1,14 @@
+Welcome to the CV-SGU wiki!
+
+Here you can find the resources and materials for the day 2 MATLAB workshop.
+
+Some useful links:
+* [MATLAB Computer Vision Onramp](https://matlabacademy.mathworks.com/details/computer-vision-onramp/orcv): this is the basis of the code
+* [Automatically detect the face using webcam images using the Computer Vision System Toolbox on MATLAB](https://www.youtube.com/watch?v=A2LY-Fu5yAU)
+* [Face parts detection; MATLAB File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/36855-face-parts-detection?s_tid=srchtitle_support_results_2_face%20detection)
+* [Face detection and tracking using live video acquisition](https://www.mathworks.com/help/vision/ug/face-detection-and-tracking-using-live-video-acquisition.html?searchHighlight=face%20detection&s_tid=srchtitle_support_results_10_face%20detection 
+)
+
+Additional reading materials:
+* [Semantic segmentation](https://encord.com/blog/guide-to-semantic-segmentation/)
+* [Ramping up machine learning and vision-based automation with synthetic data; Siemens article](https://blogs.sw.siemens.com/tecnomatix/ramping-up-machine-learning-and-vision-based-automation-with-synthetic-data/)
