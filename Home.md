@@ -5,12 +5,12 @@ Here you can find the resources and materials for the day 2 MATLAB workshop on C
 The object detection code is [here](https://github.com/xxratna/CV-SGU/blob/main/CV_objDetection.mlx).
 
 Some useful links:
-* [MATLAB Computer Vision Onramp](https://matlabacademy.mathworks.com/details/computer-vision-onramp/orcv): this is the basis of the code
+* [MATLAB Computer Vision Onramp](https://matlabacademy.mathworks.com/details/computer-vision-onramp/orcv): this is the basis of the code. If you finish this course, you can get a certificate from MathWorks.
 * [Automatically detect the face using webcam images using the Computer Vision System Toolbox on MATLAB](https://www.youtube.com/watch?v=A2LY-Fu5yAU)
 * [Face parts detection; MATLAB File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/36855-face-parts-detection?s_tid=srchtitle_support_results_2_face%20detection)
 * [Face detection and tracking using live video acquisition](https://www.mathworks.com/help/vision/ug/face-detection-and-tracking-using-live-video-acquisition.html?searchHighlight=face%20detection&s_tid=srchtitle_support_results_10_face%20detection 
 )
-* [MATLAB Image Processing Onramp](https://matlabacademy.mathworks.com/details/image-processing-with-matlab/mlip)
+* [MATLAB Image Processing Onramp](https://matlabacademy.mathworks.com/details/image-processing-with-matlab/mlip). If you finish this course, you can get a certificate from MathWorks.
 
 Additional reading materials:
 * [Semantic segmentation](https://encord.com/blog/guide-to-semantic-segmentation/)
