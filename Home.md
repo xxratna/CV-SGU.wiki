@@ -2,6 +2,8 @@ Welcome to the CV-SGU wiki!
 
 Here you can find the resources and materials for the day 2 MATLAB workshop on Computer Vision.
 
+The object detection code is [here](https://github.com/xxratna/CV-SGU/blob/main/CV_objDetection.mlx).
+
 Some useful links:
 * [MATLAB Computer Vision Onramp](https://matlabacademy.mathworks.com/details/computer-vision-onramp/orcv): this is the basis of the code
 * [Automatically detect the face using webcam images using the Computer Vision System Toolbox on MATLAB](https://www.youtube.com/watch?v=A2LY-Fu5yAU)
