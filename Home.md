@@ -4,6 +4,7 @@ Here you can find the resources and materials for the day 2 MATLAB workshop on C
 
 The object detection code is [here](https://github.com/xxratna/CV-SGU/blob/main/CV_objDetection.mlx).
 Sample videos are [here](https://github.com/intel-iot-devkit/sample-videos).
+Image processing [submission](https://drive.google.com/drive/folders/11ymOlGF3s-wF6UGG_3bo7W1Q-zj7XJRt?usp=drive_link).
 
 Some useful links:
 * [MATLAB Computer Vision Onramp](https://matlabacademy.mathworks.com/details/computer-vision-onramp/orcv): this is the basis of the code. If you finish this course, you can get a certificate from MathWorks.
